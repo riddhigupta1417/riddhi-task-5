@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Riddhi's Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Riddhi's Store</h1>
+    <button id="cartBtn">Cart (<span id="cartCount">0</span>)</button>
+  </header>
+
+  <div id="intro">
+    <h2>Welcome to Riddhi's Store</h2>
+    <button id="shopBtn">Let's Shop</button>
+  </div>
+
+  <div id="products"></div>
+
+  <div id="cartSection">
+    <h2>Your Cart</h2>
+    <div id="cartItems"></div>
+    <button class="buy-btn" onclick="showOrderForm()">Buy Now</button>
+  </div>
+
+  <div id="orderForm">
+    <h2>Enter Your Details</h2>
+    <input type="text" id="name" placeholder="Full Name" required />
+    <input type="email" id="email" placeholder="Email ID" required />
+    <input type="tel" id="contact" placeholder="Contact Number" required />
+    <textarea id="address" placeholder="Address" required></textarea>
+    <button class="place-order-btn" onclick="placeOrder()">Place Order</button>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Riddhi's Store. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
